@@ -11,7 +11,7 @@ manifest:
       import: app/west.yml
     - name: zmk-driver-kscan-duplex
       remote: badjeff
-      revision: main
+      revision: master
   self:
     path: config
 
